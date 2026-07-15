@@ -1,0 +1,107 @@
+/* ============================================================
+   NVM design tokens — afgeleid van @nvm/ui (_ds bundle).
+   Ramp-tokens komen 1-op-1 uit het design system; de semantische
+   tokens eronder zijn de portaal-specifieke aliassen.
+   ============================================================ */
+
+@font-face {
+  font-family: "Cera Pro";
+  src: url("/fonts/cera-pro-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cera Pro";
+  src: url("/fonts/cera-pro-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cera Pro";
+  src: url("/fonts/cera-pro-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* --- Ramps (verbatim uit @nvm/ui) --- */
+  --color-brand-100: #e6effb;
+  --color-brand-200: #b3cef2;
+  --color-brand-300: #669ce4;
+  --color-brand-400: #2674d9;
+  --color-brand-500: #005ad2;
+  --color-brand-600: #0452bb;
+  --color-brand-700: #00367e;
+  --color-brand-800: #001b3f;
+
+  --color-flower-100: #ffedf1;
+  --color-flower-500: #d93659;
+  --color-flower-600: #cc3858;
+
+  --color-gray-200: #c8c8c8;
+  --color-gray-400: #6b6b6b;
+
+  /* --- Typography --- */
+  --font-sans: "Cera Pro", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* --- Semantische portaal-tokens --- */
+  --portal-bg: #f7f3ef;
+  --surface: #ffffff;
+  --surface-warm: #fbf7f2;
+  --surface-sand: #f3ede6;
+  --surface-sand-hover: #faf6f1;
+  --surface-brand-tint: #e8f0fb;
+
+  --ink: #0a1f33;
+  --ink-strong: #1a2b40;
+  --ink-soft: #3a4a5c;
+  --muted: #7a7167;
+  --muted-warm: #9a8978;
+  --muted-faint: #a89f95;
+  --muted-taupe: #b3a99d;
+  --accent-bark: #7d6b4f;
+
+  --border: #ece3da;
+  --border-soft: #f3ede6;
+  --border-strong: #d9cdbf;
+
+  --brand: var(--color-brand-500);
+  --brand-deep: var(--color-brand-700);
+  --brand-tint: var(--surface-brand-tint);
+
+  --success: #1e8a35;
+  --success-deep: #16702b;
+  --success-tint: #e6f6ea;
+  --danger: #c5294a;
+  --danger-bright: #d93659;
+  --danger-tint: #ffedf1;
+  --warn: #d9a400;
+  --warn-ink: #9a6a12;
+  --warn-tint: #fff3df;
+  --star: #f5b400;
+
+  --footer-bg: #04284f;
+  --footer-fg: #9fb6d2;
+
+  /* --- Radius --- */
+  --radius-sm: 9px;
+  --radius-md: 13px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* --- Shadows --- */
+  --shadow-card: inset 0 0 0 1px var(--border);
+  --shadow-pop: 0 14px 38px rgba(0, 48, 135, 0.17);
+  --shadow-modal: 0 24px 60px rgba(0, 48, 135, 0.28);
+  --shadow-hero: 0 16px 36px rgba(0, 48, 135, 0.22);
+
+  /* --- Layout --- */
+  --content-max: 1240px;
+  --content-pad: clamp(16px, 4vw, 40px);
+  --sidebar-w: 252px;
+  --sidebar-w-narrow: 74px;
+}

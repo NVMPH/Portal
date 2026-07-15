@@ -1,0 +1,244 @@
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 35;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 14px var(--content-pad);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.greetingWrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.greeting {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--brand);
+  letter-spacing: -0.2px;
+  line-height: 1.1;
+}
+
+.date {
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #a08a78;
+}
+
+.bellWrap {
+  position: relative;
+  flex: none;
+}
+
+.bellBtn {
+  position: relative;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: var(--radius-pill);
+  background: var(--danger-bright);
+  border: 1.5px solid #fff;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Notificatiedialoog --- */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(10, 31, 51, 0.34);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: drop-in 0.16s ease;
+}
+
+.dialog {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-modal);
+  padding: 10px;
+  width: 380px;
+  max-width: 92vw;
+}
+
+.dialogHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+}
+
+.dialogTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.closeBtn {
+  border: none;
+  background: #f4eee7;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  background: #e9e0d6;
+}
+
+.notif {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+}
+
+.notif:hover {
+  background: var(--portal-bg);
+}
+
+.notifDot {
+  margin-top: 5px;
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.notifBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.notifTitle {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-strong);
+  line-height: 1.3;
+}
+
+.notifSub {
+  display: block;
+  margin-top: 1px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.notifTime {
+  flex: none;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--muted-faint);
+}
+
+.allLink {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 4px;
+  padding: 9px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--brand);
+  border: none;
+  background: none;
+}
+
+/* --- Mobiele bovenbalk --- */
+
+.mobileBar {
+  display: none;
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--brand);
+  align-items: center;
+  gap: 13px;
+  padding: 11px 16px;
+}
+
+.hamburger {
+  flex: none;
+  border: none;
+  background: rgba(255, 255, 255, 0.16);
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobileLogo {
+  height: 34px;
+  width: auto;
+  flex: none;
+  filter: brightness(0) invert(1);
+}
+
+.mobileLabel {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.scrim {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .mobileBar {
+    display: flex;
+  }
+  .scrim {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 70;
+    background: rgba(0, 20, 50, 0.45);
+    border: none;
+  }
+}

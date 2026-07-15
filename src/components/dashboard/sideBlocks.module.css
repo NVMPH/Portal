@@ -1,0 +1,573 @@
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.title {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.subTitle {
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted-warm);
+}
+
+.periodTag {
+  flex: none;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  background: var(--surface-sand);
+  border-radius: var(--radius-pill);
+  padding: 4px 11px;
+}
+
+/* --- Jouw prestaties --- */
+
+.verdict {
+  margin-top: 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--success-tint);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+
+.verdictIcon {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.verdictTitle {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--success-deep);
+  line-height: 1.15;
+}
+
+.verdictSub {
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #3f7a52;
+  line-height: 1.3;
+}
+
+.statGrid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.stat {
+  background: #f9f5f0;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.statLabel {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--muted-warm);
+}
+
+.statValue {
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.statNote {
+  margin-top: 5px;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.statDelta {
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--success);
+}
+
+.barSection {
+  margin-top: 12px;
+}
+
+.barLabels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+
+.barTrack {
+  position: relative;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: #eee4da;
+  overflow: hidden;
+}
+
+.barFill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: var(--brand);
+  border-radius: var(--radius-pill);
+}
+
+.barMarker {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 2px;
+  background: var(--muted);
+}
+
+.fullBtn {
+  margin-top: 14px;
+  width: 100%;
+}
+
+/* --- PE & certificering --- */
+
+.peList {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.peItem {
+  border: 1px solid #f0e9e2;
+  border-radius: var(--radius-md);
+  padding: 13px;
+}
+
+.peHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.peName {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-strong);
+}
+
+.peDays {
+  flex: none;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  padding: 3px 9px;
+  white-space: nowrap;
+}
+
+.peScore {
+  margin-top: 9px;
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.peDone {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.peTotal {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted-warm);
+}
+
+.peBar {
+  margin-top: 8px;
+  height: 7px;
+  border-radius: var(--radius-pill);
+  background: #eee4da;
+  overflow: hidden;
+}
+
+.peBarFill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+}
+
+.peFoot {
+  margin-top: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.peLeft {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.peDeadline {
+  font-size: 10.5px;
+  font-weight: 500;
+  color: var(--muted-faint);
+}
+
+.peRecommend {
+  margin-top: 15px;
+  background: var(--brand-tint);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.peRecBadge {
+  display: inline-block;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--brand);
+  background: var(--surface);
+  border-radius: var(--radius-pill);
+  padding: 3px 9px;
+  margin-bottom: 9px;
+}
+
+.peRecRow {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.peRecTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.peRecSub {
+  margin-top: 3px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #54657a;
+  line-height: 1.4;
+}
+
+.peRecBtn {
+  margin-top: 12px;
+  width: 100%;
+  border: none;
+  background: var(--brand);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.peRecBtn:hover {
+  background: #00408f;
+}
+
+.peRecLink {
+  margin-top: 8px;
+  width: 100%;
+  border: none;
+  background: none;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+/* --- Jouw NVM Waarde --- */
+
+.waardeHero {
+  background: var(--brand-tint);
+  border-radius: 14px;
+  padding: 15px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.waardeHeroLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5a78a0;
+  line-height: 1.3;
+}
+
+.waardeHeroValue {
+  margin-top: 4px;
+  font-size: 29px;
+  font-weight: 700;
+  color: var(--brand);
+  line-height: 1;
+}
+
+.waardeHeroSub {
+  margin-top: 6px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #5a6b80;
+  line-height: 1.35;
+}
+
+.donut {
+  position: relative;
+  flex: none;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donutInner {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: var(--brand-tint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.waardeStats {
+  margin-top: 11px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.waardeStat {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 13px 14px;
+}
+
+.waardeStatLabel {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+.waardeStatValue {
+  margin-top: 7px;
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--brand);
+  line-height: 1;
+}
+
+/* --- Meer waarde uit NVM --- */
+
+.recBadge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--brand);
+  background: var(--brand-tint);
+  padding: 3px 8px;
+  border-radius: var(--radius-pill);
+}
+
+.recSub {
+  margin-top: 3px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted-warm);
+}
+
+.recList {
+  margin-top: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.recItem {
+  text-align: left;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.recItem:hover {
+  box-shadow: 0 5px 14px rgba(0, 48, 135, 0.09);
+  border-color: #e4d9cd;
+}
+
+.recIcon {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.recName {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-strong);
+}
+
+.recDesc {
+  margin-top: 1px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+/* --- Persoonlijk contact --- */
+
+.contactCard {
+  background: var(--surface-warm);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.contactEyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  color: var(--accent-bark);
+}
+
+.contactTitle {
+  margin-top: 7px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.contactBody {
+  margin-top: 7px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #5a6b7a;
+  line-height: 1.5;
+}
+
+.advisors {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.avatarStack {
+  display: flex;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #fff;
+  border: 2px solid var(--surface-warm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.avatar + .avatar {
+  margin-left: -10px;
+}
+
+.advisorMeta {
+  flex: 1;
+  min-width: 0;
+}
+
+.advisorTitle {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.advisorStatus {
+  margin-top: 1px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.statusDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--success);
+  flex: none;
+}
+
+.contactActions {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
